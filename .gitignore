@@ -1,0 +1,17 @@
+# Build directories
+bin/
+obj/
+
+# Visual Studio settings
+.vs/
+*.user
+*.suo
+
+# Debug / log files
+*.pdb
+*.ilk
+*.log
+
+# Temporary files
+*.tmp
+*.cache
